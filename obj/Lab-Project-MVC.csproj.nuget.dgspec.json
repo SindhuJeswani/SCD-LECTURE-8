@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\2212191\\Desktop\\SCD-Lab\\Lab-Project-MVC\\Lab-Project-MVC.csproj": {}
+    "C:\\Users\\2212326\\Desktop\\SCD lab\\SCD-LAB-MVC\\Lab-Project-MVC.csproj": {}
   },
   "projects": {
-    "C:\\Users\\2212191\\Desktop\\SCD-Lab\\Lab-Project-MVC\\Lab-Project-MVC.csproj": {
+    "C:\\Users\\2212326\\Desktop\\SCD lab\\SCD-LAB-MVC\\Lab-Project-MVC.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\2212191\\Desktop\\SCD-Lab\\Lab-Project-MVC\\Lab-Project-MVC.csproj",
+        "projectUniqueName": "C:\\Users\\2212326\\Desktop\\SCD lab\\SCD-LAB-MVC\\Lab-Project-MVC.csproj",
         "projectName": "Lab-Project-MVC",
-        "projectPath": "C:\\Users\\2212191\\Desktop\\SCD-Lab\\Lab-Project-MVC\\Lab-Project-MVC.csproj",
-        "packagesPath": "C:\\Users\\2212191\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\2212191\\Desktop\\SCD-Lab\\Lab-Project-MVC\\obj\\",
+        "projectPath": "C:\\Users\\2212326\\Desktop\\SCD lab\\SCD-LAB-MVC\\Lab-Project-MVC.csproj",
+        "packagesPath": "C:\\Users\\2212326\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\2212326\\Desktop\\SCD lab\\SCD-LAB-MVC\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\2212191\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\2212326\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

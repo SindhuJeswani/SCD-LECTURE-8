@@ -25,7 +25,7 @@ namespace Lab_Project_MVC.Models.Entities
         public decimal Price { get; set; }
 
         [Column("product_desc")]
-        [Required, StringLength(100)]
+        [Required, StringLength(200)]
         public string ProductDescription { get; set; }
     }
 }
